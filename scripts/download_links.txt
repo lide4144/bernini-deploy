@@ -1,0 +1,27 @@
+# Bernini-R 手动下载链接（hf-mirror，一行一个，复制整行）
+# 放哪见每行末尾的 # 注释（相对 KreaComfyui/ComfyUI/models/）
+# 文件名不要改。下完可删掉本文件。
+
+# ── 必下 5 个（int8 主方案，共约 34.4 GiB）────────────────────────────
+
+https://hf-mirror.com/Comfy-Org/Bernini-R/resolve/main/diffusion_models/wan2.2_bernini_r_high_noise_int8_convrot.safetensors   # -> diffusion_models/
+https://hf-mirror.com/Comfy-Org/Bernini-R/resolve/main/diffusion_models/wan2.2_bernini_r_low_noise_int8_convrot.safetensors    # -> diffusion_models/
+https://hf-mirror.com/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors   # -> text_encoders/
+https://hf-mirror.com/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/vae/wan_2.1_vae.safetensors   # -> vae/（下载后改名为 Wan2_1_VAE_bf16.safetensors，蓝图按此名找文件）
+https://hf-mirror.com/Cyph3r/lightx2v_T2V_14B_cfg_step_distill_v2_lora_rank64_bf16/resolve/main/lightx2v_T2V_14B_cfg_step_distill_v2_lora_rank64_bf16.safetensors   # -> loras/
+
+# ── 可选 ──────────────────────────────────────────────────────────────
+
+# fp8 备选（换掉上面 #1/#2，官方原生蓝图用）：
+https://hf-mirror.com/Comfy-Org/Bernini-R/resolve/main/diffusion_models/wan2.2_bernini_r_high_noise_fp8_scaled.safetensors   # -> diffusion_models/
+https://hf-mirror.com/Comfy-Org/Bernini-R/resolve/main/diffusion_models/wan2.2_bernini_r_low_noise_fp8_scaled.safetensors    # -> diffusion_models/
+
+# 1.3B 冒烟测试版（先跑通管线用）：
+https://hf-mirror.com/Comfy-Org/Bernini-R/resolve/main/diffusion_models/wan2.1_bernini_1.3B_fp16.safetensors   # -> diffusion_models/
+
+# ── 目标目录（绝对路径）────────────────────────────────────────────────
+
+# <KreaComfyui>\ComfyUI\models\diffusion_models\
+# <KreaComfyui>\ComfyUI\models\text_encoders\
+# <KreaComfyui>\ComfyUI\models\vae\
+# <KreaComfyui>\ComfyUI\models\loras\
