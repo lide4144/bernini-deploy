@@ -3,7 +3,7 @@
 #   powershell -ExecutionPolicy Bypass -File prepare_bernini.ps1            # DEFAULT: int8_convrot (Krea-style path)
 #   powershell -ExecutionPolicy Bypass -File prepare_bernini.ps1 -Fp8       # alt: fp8_scaled (official blueprint default)
 #   powershell -ExecutionPolicy Bypass -File prepare_bernini.ps1 -Smoke     # also fetch 1.3B light model for pipeline smoke test
-# Targets: C:/Users/lianj/Software/KreaComfyui/ComfyUI/models/<subdir>
+# Targets: <KreaComfyui>/ComfyUI/models/<subdir> (or pass -ModelsDir)
 # Note: ASCII-only output on purpose (avoids codepage issues on Windows PS 5.1).
 
 param(
